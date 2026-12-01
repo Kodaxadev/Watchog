@@ -1,0 +1,32 @@
+{
+  "status": "EXPLORATORY_ONLY",
+  "seed": 20261201,
+  "geometry": "opposite",
+  "flux": 0.0,
+  "drive": 0.0,
+  "temperature": 0.5,
+  "dt": 0.002,
+  "steps": 500000,
+  "burn_steps": 100000,
+  "recorded_samples": 20000,
+  "sample_mean_energy": -2.0093083166957357,
+  "descriptive_block_spread": 0.13389332008284235,
+  "boltzmann_grid_coarse": {
+    "mean_energy": -2.052249824970462
+  },
+  "boltzmann_grid_fine": {
+    "mean_energy": -2.052249824970486
+  },
+  "grid_refinement_difference": -2.398081733190338e-14,
+  "winding_counts": {
+    "0": 19256,
+    "1": 374,
+    "-1": 370
+  },
+  "limitations": [
+    "single trajectory and exploratory parameters",
+    "block spread is not a calibrated confidence interval",
+    "mixing, detailed balance, current, and entropy-production tests remain open",
+    "midpoint quadrature error is estimated only by one grid refinement"
+  ]
+}

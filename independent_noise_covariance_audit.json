@@ -1,0 +1,10 @@
+{
+  "seed": 84853,
+  "samples": 200000,
+  "vartheta": 0.4,
+  "dt": 0.02,
+  "target": "2*vartheta*dt*(I-11^T/4), computed independently",
+  "max_absolute_covariance_error": 4.42310843122868e-05,
+  "max_entrywise_approx_standard_error_units": 1.1655914150480717,
+  "note": "entrywise Gaussian standard errors are diagnostic, not a simultaneous 99% eigenvalue confidence test"
+}

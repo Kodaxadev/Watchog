@@ -1,0 +1,17 @@
+{
+  "method": "direct midpoint quadrature in theta1,theta2,theta3 with theta4=0",
+  "source_dependencies": "Python standard library only; does not import watchog.model",
+  "geometry": "opposite",
+  "flux": 0.0,
+  "temperature": 0.5,
+  "mean_energy_by_grid": {
+    "12": -2.052249824970462,
+    "24": -2.052249824970485,
+    "48": -2.05224982497052
+  },
+  "adjacent_refinement_differences": {
+    "12_to_24": -2.3092638912203256e-14,
+    "24_to_48": -3.5083047578154947e-14
+  },
+  "limitation": "quadrature refinement is evidence of numerical stability, not a formal error bound"
+}
